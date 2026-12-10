@@ -59,10 +59,6 @@ RAG pipeline, Multi-agent orchestration, Semantic search, Document Q&A, Format c
 - **Production-Ready**: Async FastAPI backend, PostgreSQL + pgvector, Docker environment
 - **Modern Frontend**: Next.js 14 with React, TypeScript, Tailwind CSS, and shadcn/ui components
 
-## 🎬 OmniAI Explainer
-
-[![Watch the OmniAI document intelligence explainer](https://pub-8cdcaca0d65340d2a1b31590b3571f34.r2.dev/agentic-omini/agentic-omni-explainer-poster.jpg)](https://pub-8cdcaca0d65340d2a1b31590b3571f34.r2.dev/agentic-omini/agentic-omni-explainer.mp4)
-
 ## 🏗️ Architecture
 
 ### Backend Modules
