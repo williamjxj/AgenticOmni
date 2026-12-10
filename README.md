@@ -10,7 +10,7 @@
 
 ## 🎥 Product Explainer
 
-[![Watch the AgenticOmni explainer](https://pub-280494fad9014906948b6a6a70b3466f.r2.dev/videos/agentic-omni/agentic-omni-explainer-poster.jpg)](https://pub-280494fad9014906948b6a6a70b3466f.r2.dev/videos/agentic-omni/agentic-omni-explainer.mp4)
+[![Watch the AgenticOmni explainer](https://pub-8cdcaca0d65340d2a1b31590b3571f34.r2.dev/videos/agentic-omni/agentic-omni-explainer-poster.jpg)](https://pub-8cdcaca0d65340d2a1b31590b3571f34.r2.dev/videos/agentic-omni/agentic-omni-explainer.mp4)
 
 *Click the preview to play the 90-second explainer.*
 
