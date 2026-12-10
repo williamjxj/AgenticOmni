@@ -59,6 +59,15 @@ RAG pipeline, Multi-agent orchestration, Semantic search, Document Q&A, Format c
 - **Production-Ready**: Async FastAPI backend, PostgreSQL + pgvector, Docker environment
 - **Modern Frontend**: Next.js 14 with React, TypeScript, Tailwind CSS, and shadcn/ui components
 
+### App Preview
+
+| | |
+|:-------------------------:|:-------------------------:|
+| ![Upload](assets/1.png) | ![Documents](assets/2.png) |
+| **Upload** – Drag-and-drop upload, batch support | **Documents** – List and manage ingested documents |
+| ![Search](assets/3.png) | ![Overview](assets/4.png) |
+| **Search** – Semantic search over embedded content | **Overview** – Dashboard and workflow |
+
 ## 🏗️ Architecture
 
 ### Backend Modules
