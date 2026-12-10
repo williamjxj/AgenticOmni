@@ -195,6 +195,9 @@ pnpm-debug.log*
 # ============================================================================
 # Project-Specific
 # ============================================================================
+# Machine-specific pointer to the archived explainer workspace on Samsung.
+/videos
+
 # Alembic migration scripts (keep versions/, ignore local test migrations)
 # Uncomment if you want to ignore specific migration versions:
 # src/storage_indexing/migrations/versions/*_local_test.py

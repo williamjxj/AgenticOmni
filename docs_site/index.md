@@ -104,20 +104,6 @@ AgenticOmni is an enterprise-grade AI document intelligence platform built on an
 
 ---
 
-## 📸 Screenshots
-
-### Upload Interface
-![Upload](assets/1.png)
-*Drag-and-drop upload with batch support*
-
-### Document Management
-![Documents](assets/2.png)
-*List and manage ingested documents*
-
-### Search Interface
-![Search](assets/3.png)
-*AI-powered semantic search*
-
 ---
 
 ## 📖 Documentation

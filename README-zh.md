@@ -1,8 +1,5 @@
 # 万象智文Omni Intelligent Documents（OmniAI）: AI驱动的文档智能平台
 
-**状态**：✅ MVP已完成 - 文档上传与处理流水线  
-**版本**：0.8.0  
-**许可证**：专有
 
 > 🌐 **文档站点**：[https://williamjxj.github.io/AgenticOmni](https://williamjxj.github.io/AgenticOmni)  
 > 🚀 **快速开始**：见 [docs/quickstart.md](docs/quickstart.md)  

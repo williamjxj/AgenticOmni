@@ -1,4 +1,4 @@
-# OmniAI (万象智文Omni Intelligent Documents): AI-Powered Document Intelligence Platform
+# OmniAI: AI-Powered Multi-format Document Intelligence Platform
 
 **Status**: ✅ MVP Complete - Document Upload & Processing Pipeline  
 **Version**: 0.8.0  
@@ -16,7 +16,18 @@
 
 ## 📄 Overview
 
-OmniAI (万象智文Omni Intelligent Documents) is an enterprise-grade AI document intelligence platform built on an ETL-to-RAG pipeline architecture. The system transforms complex multi-format documents (PDF, DOCX, TXT) into searchable, intelligent knowledge bases powered by retrieval-augmented generation.
+OmniAI (Omni Intelligent Documents) is an enterprise-grade AI document intelligence platform built on an ETL-to-RAG pipeline architecture. The system transforms complex multi-format documents (PDF, DOCX, TXT) into searchable, intelligent knowledge bases powered by retrieval-augmented generation.
+
+A RAG-powered, multi-agent platform that ingests and understands heterogeneous document types — PDFs, Word, images, scanned files — and delivers structured intelligence. Serves as the AI document backbone for enterprise workflows.
+
+**Services:**
+RAG pipeline, Multi-agent orchestration, Semantic search, Document Q&A, Format conversion
+
+**Highlights:**
+- Multi-modal input: Any format, any source
+- RAG architecture: Grounded, cited answers
+- Platform layer: Powers AgenticAP & AutoBidder
+- Enterprise scale: Large doc corpus support
 
 ### 🎯 Current Features (v0.8.0)
 
@@ -48,14 +59,9 @@ OmniAI (万象智文Omni Intelligent Documents) is an enterprise-grade AI docume
 - **Production-Ready**: Async FastAPI backend, PostgreSQL + pgvector, Docker environment
 - **Modern Frontend**: Next.js 14 with React, TypeScript, Tailwind CSS, and shadcn/ui components
 
-### App Preview
+## 🎬 OmniAI Explainer
 
-| | |
-|:-------------------------:|:-------------------------:|
-| ![Upload](assets/1.png) | ![Documents](assets/2.png) |
-| **Upload** – Drag-and-drop upload, batch support | **Documents** – List and manage ingested documents |
-| ![Search](assets/3.png) | ![Overview](assets/4.png) |
-| **Search** – Semantic search over embedded content | **Overview** – Dashboard and workflow |
+[![Watch the OmniAI document intelligence explainer](https://pub-8cdcaca0d65340d2a1b31590b3571f34.r2.dev/agentic-omini/agentic-omni-explainer-poster.jpg)](https://pub-8cdcaca0d65340d2a1b31590b3571f34.r2.dev/agentic-omini/agentic-omni-explainer.mp4)
 
 ## 🏗️ Architecture
 
