@@ -8,6 +8,10 @@
 > 🚀 **Quick Start**: See [docs/quickstart.md](docs/quickstart.md) for immediate setup  
 > 📖 **Next Steps Guide**: [docs/next-steps.md](docs/next-steps.md) - Upload → RAG → Search workflow
 
+## 🎥 Product Explainer
+
+https://github.com/user-attachments/assets/4db51b86-9408-4b1c-9d43-91906c012659
+
 ## 📄 Overview
 
 OmniAI (万象智文Omni Intelligent Documents) is an enterprise-grade AI document intelligence platform built on an ETL-to-RAG pipeline architecture. The system transforms complex multi-format documents (PDF, DOCX, TXT) into searchable, intelligent knowledge bases powered by retrieval-augmented generation.
